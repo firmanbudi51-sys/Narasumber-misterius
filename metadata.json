@@ -1,0 +1,6 @@
+{
+  "name": "Misi Narasumber Misterius",
+  "description": "Game edukasi interaktif wawancara Bahasa Sunda (Hot Seat Undak Usuk) untuk siswa SMA kelas 11.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
